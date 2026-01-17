@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Amol Electricals</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://placehold.co/32x32/0A2342/FFFFFF?text=AE">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">⚡</div>
+                <span class="logo-text">Amol Electricals</span>
+            </a>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About Us</a></li>
+                <li><a href="products.html" class="nav-link active">Products</a></li>
+                <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Our Product Range</h1>
+            <p class="page-subtitle">High-performance electrical solutions for diverse industrial applications</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-page">
+        <div class="container">
+            <!-- Category Navigation -->
+            <div class="category-nav">
+                <button class="cat-btn active" data-category="current-transformers">
+                    <span class="cat-icon">🔌</span>
+                    <span class="cat-text">Current Transformers</span>
+                </button>
+                <button class="cat-btn" data-category="control-transformers">
+                    <span class="cat-icon">⚙️</span>
+                    <span class="cat-text">Control Transformers</span>
+                </button>
+                <button class="cat-btn" data-category="line-choke">
+                    <span class="cat-icon">🌀</span>
+                    <span class="cat-text">Line Choke</span>
+                </button>
+                <button class="cat-btn" data-category="custom-products">
+                    <span class="cat-icon">🔧</span>
+                    <span class="cat-text">Customised Products</span>
+                </button>
+            </div>
+
+            <!-- Mobile Category Selector -->
+            <select class="mobile-category-selector" id="mobileCategory">
+                <option value="current-transformers">Current Transformers</option>
+                <option value="control-transformers">Control Transformers</option>
+                <option value="line-choke">Line Choke</option>
+                <option value="custom-products">Customised Products</option>
+            </select>
+
+            <!-- Current Transformers Category -->
+            <div class="category-section active" id="current-transformers">
+                <div class="category-header">
+                    <h2>Current Transformers</h2>
+                    <p>Precision measurement transformers for accurate current monitoring, protection, and energy metering in electrical systems.</p>
+                </div>
+                
+                <!-- Slider Section -->
+                <div class="category-slider">
+                    <div class="slider-container">
+                        <div class="slider-wrapper">
+                            <!-- Slide 1 -->
+                            <div class="slider-slide active" data-slide="0">
+                                <div class="slide-image">
+                                    <img src="./@img/nylon-abs-resin-cast-ct.jpg" alt="Nylon ABS Current Transformer">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>Nylon/ABS Current Transformers</h3>
+                                    <p>Lightweight, high insulation, aesthetic protection. Ideal for applications requiring moderate protection and lightweight design.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> High Precision</span>
+                                        <span><i class="fas fa-check"></i> IP20 Protection</span>
+                                        <span><i class="fas fa-check"></i> Indoor Use</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 2 -->
+                            <div class="slider-slide" data-slide="1">
+                                <div class="slide-image">
+                                    <img src="./@img/Nylon-abs-resin-cast-current-transformer.jpg" alt="Resin Cast Current Transformer">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>Resin Cast Series</h3>
+                                    <p>Rugged construction with enhanced durability. Superior mechanical protection for demanding industrial environments.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> IP65/66 Protection</span>
+                                        <span><i class="fas fa-check"></i> Weather Proof</span>
+                                        <span><i class="fas fa-check"></i> Outdoor Use</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 3 -->
+                            <div class="slider-slide" data-slide="2">
+                                <div class="slide-image">
+                                    <img src="./@img/rectangular-resin-type-current-transformer.jpg" alt="Rectangular Resin Type">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>Rectangular Resin Type</h3>
+                                    <p>Specifically designed for busbar applications. Compact fit with excellent thermal dissipation characteristics.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> Busbar Mounting</span>
+                                        <span><i class="fas fa-check"></i> Compact Design</span>
+                                        <span><i class="fas fa-check"></i> High Thermal Rating</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 4 -->
+                            <div class="slider-slide" data-slide="3">
+                                <div class="slide-image">
+                                    <img src="./@img/resin-cast-round-ct-special-purpose.jpg" alt="Resin Cast Round">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>Resin Cast Round Series</h3>
+                                    <p>Circular conductor protection with dust and moisture resistance. Ideal for outdoor installations.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> IP65 Rated</span>
+                                        <span><i class="fas fa-check"></i> Moisture Resistant</span>
+                                        <span><i class="fas fa-check"></i> Durable Construction</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slider Controls -->
+                        <div class="slider-controls">
+                            <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                            <div class="slider-dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                                <span class="dot" data-slide="2"></span>
+                                <span class="dot" data-slide="3"></span>
+                            </div>
+                            <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        
+                        <!-- Auto-play toggle -->
+                        <div class="slider-auto">
+                            <button class="auto-toggle active">
+                                <i class="fas fa-pause"></i> Pause Auto-play
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Current Variants Display -->
+                    <div class="current-variants" id="current-variants">
+                        <h3>Current Transformer Variants</h3>
+                        <div class="variants-grid">
+                            <!-- Variants will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Control Transformers Category -->
+            <div class="category-section" id="control-transformers">
+                <div class="category-header">
+                    <h2>Control Transformers</h2>
+                    <p>Reliable voltage transformation for control circuits in industrial automation, machinery, and instrumentation systems.</p>
+                </div>
+                
+                <!-- Slider Section -->
+                <div class="category-slider">
+                    <div class="slider-container">
+                        <div class="slider-wrapper">
+                            <!-- Slide 1 -->
+                            <div class="slider-slide active" data-slide="0">
+                                <div class="slide-image">
+                                    <img src="./@img/tape-wound-metering-round-round-type.png" alt="Single Phase Control Transformer">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>Single Phase Control Transformers</h3>
+                                    <p>Designed for supplying control circuits with single-phase input. Reliable and efficient for various control applications.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> Up to 5000VA</span>
+                                        <span><i class="fas fa-check"></i> Class B Insulation</span>
+                                        <span><i class="fas fa-check"></i> Panel Mount</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 2 -->
+                            <div class="slider-slide" data-slide="1">
+                                <div class="slide-image">
+                                    <img src="./@img/resin-cast-round-current-transformer.jpg" alt="Three Phase Control Transformer">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>Three Phase Control Transformers</h3>
+                                    <p>Used in industrial settings for control circuits for motors, PLCs, instrumentation, etc. Robust and reliable for heavy-duty applications.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> Up to 10000VA</span>
+                                        <span><i class="fas fa-check"></i> Class F Insulation</span>
+                                        <span><i class="fas fa-check"></i> Heavy-duty</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slider Controls -->
+                        <div class="slider-controls">
+                            <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                            <div class="slider-dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                            </div>
+                            <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        
+                        <!-- Auto-play toggle -->
+                        <div class="slider-auto">
+                            <button class="auto-toggle active">
+                                <i class="fas fa-pause"></i> Pause Auto-play
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Current Variants Display -->
+                    <div class="current-variants">
+                        <h3>Control Transformer Variants</h3>
+                        <div class="variants-grid">
+                            <!-- Variants will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Line Choke Category -->
+            <div class="category-section" id="line-choke">
+                <div class="category-header">
+                    <h2>Line Choke</h2>
+                    <p>EMI suppression and inrush current limitation devices essential for power quality management in electrical systems.</p>
+                </div>
+                
+                <!-- Slider Section -->
+                <div class="category-slider">
+                    <div class="slider-container">
+                        <div class="slider-wrapper">
+                            <!-- Slide 1 -->
+                            <div class="slider-slide active" data-slide="0">
+                                <div class="slide-image">
+                                    <img src="./@img/nylon-current-transformer.jpg" alt="Line Choke LC-1100">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>Standard Line Choke</h3>
+                                    <p>Standard line choke for harmonic suppression in VFD applications and power quality improvement.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> Up to 100A</span>
+                                        <span><i class="fas fa-check"></i> Class H Insulation</span>
+                                        <span><i class="fas fa-check"></i> VFD Applications</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 2 -->
+                            <div class="slider-slide" data-slide="1">
+                                <div class="slide-image">
+                                    <img src="./@img/tape-wound-metering-round-round-type.png" alt="Line Choke LC-1200">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>High Current Line Choke</h3>
+                                    <p>High current rating model for industrial applications with heavy power loads.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> Up to 500A</span>
+                                        <span><i class="fas fa-check"></i> Class C Insulation</span>
+                                        <span><i class="fas fa-check"></i> Heavy Industry</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slider Controls -->
+                        <div class="slider-controls">
+                            <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                            <div class="slider-dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                            </div>
+                            <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        
+                        <!-- Auto-play toggle -->
+                        <div class="slider-auto">
+                            <button class="auto-toggle active">
+                                <i class="fas fa-pause"></i> Pause Auto-play
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Current Variants Display -->
+                    <div class="current-variants">
+                        <h3>Line Choke Variants</h3>
+                        <div class="variants-grid">
+                            <!-- Variants will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Custom Products Category -->
+            <div class="category-section" id="custom-products">
+                <div class="category-header">
+                    <h2>Customised Products</h2>
+                    <p>Tailored transformer designs to meet unique client requirements across industries. From specialized ratings to specific environmental protections.</p>
+                </div>
+                
+                <!-- Slider Section -->
+                <div class="category-slider">
+                    <div class="slider-container">
+                        <div class="slider-wrapper">
+                            <!-- Slide 1 -->
+                            <div class="slider-slide active" data-slide="0">
+                                <div class="slide-image">
+                                    <img src="./@img/tape-wound-metering-round-round-type.png" alt="Custom Solutions">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>Custom Transformer Solutions</h3>
+                                    <p>Complete custom design service for unique transformer requirements across all industries.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> Bespoke Designs</span>
+                                        <span><i class="fas fa-check"></i> Rapid Prototyping</span>
+                                        <span><i class="fas fa-check"></i> Complete Testing</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 2 -->
+                            <div class="slider-slide" data-slide="1">
+                                <div class="slide-image">
+                                    <img src="./@img/varnish-tape-insulated-rectangular-ct.jpg" alt="Special Environment">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>Special Environment Solutions</h3>
+                                    <p>Transformers designed for extreme temperatures, corrosive environments, or hazardous areas.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> -60°C to +200°C</span>
+                                        <span><i class="fas fa-check"></i> Corrosion Resistant</span>
+                                        <span><i class="fas fa-check"></i> Hazardous Area Rated</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Slide 3 -->
+                            <div class="slider-slide" data-slide="2">
+                                <div class="slide-image">
+                                    <img src="./@img/resin-cast-round-current-transformer.jpg" alt="Explosion Proof">
+                                </div>
+                                <div class="slide-content">
+                                    <h3>Explosion Proof Transformers</h3>
+                                    <p>Designed for use in hazardous locations where explosive atmospheres may occur.</p>
+                                    <div class="slide-features">
+                                        <span><i class="fas fa-check"></i> ATEX Certified</span>
+                                        <span><i class="fas fa-check"></i> Explosion Proof</span>
+                                        <span><i class="fas fa-check"></i> Hazardous Zones</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Slider Controls -->
+                        <div class="slider-controls">
+                            <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                            <div class="slider-dots">
+                                <span class="dot active" data-slide="0"></span>
+                                <span class="dot" data-slide="1"></span>
+                                <span class="dot" data-slide="2"></span>
+                            </div>
+                            <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        
+                        <!-- Auto-play toggle -->
+                        <div class="slider-auto">
+                            <button class="auto-toggle active">
+                                <i class="fas fa-pause"></i> Pause Auto-play
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Current Variants Display -->
+                    <div class="current-variants">
+                        <h3>Custom Product Solutions</h3>
+                        <div class="variants-grid">
+                            <!-- Variants will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Modal -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <div class="modal-content">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="Product Image">
+                </div>
+                <div class="modal-text">
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDescription"></p>
+                    <div class="modal-specs">
+                        <h3>Technical Specifications</h3>
+                        <ul id="modalSpecs">
+                            <!-- Will be populated by JavaScript -->
+                        </ul>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="contact.html" class="btn btn-primary">Request Quote</a>
+                        <button class="btn btn-outline" onclick="downloadBrochure()">Download Brochure</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Areas -->
+    <section class="applications">
+        <div class="container">
+            <h2 class="section-title">Application Areas</h2>
+            <div class="applications-grid">
+                <div class="app-card">
+                    <div class="app-icon">🏭</div>
+                    <h3>Industrial Automation</h3>
+                    <p>Control systems, PLCs, motor drives, and factory automation</p>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">⚡</div>
+                    <h3>Power Distribution</h3>
+                    <p>Substations, switchgear, distribution panels, and grid systems</p>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">🌞</div>
+                    <h3>Renewable Energy</h3>
+                    <p>Solar farms, wind turbines, and energy storage systems</p>
+                </div>
+                <div class="app-card">
+                    <div class="app-icon">🏢</div>
+                    <h3>Commercial Buildings</h3>
+                    <p>HVAC systems, elevators, lighting control, and building automation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">⚡</div>
+                        <span class="logo-text">Amol Electricals</span>
+                    </a>
+                    <p class="footer-about">Leading manufacturer of high-quality transformers and electrical solutions with 40+ years of excellence in engineering and innovation.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Products</h3>
+                    <ul class="footer-links">
+                        <li><a href="products.html#current-transformers">Current Transformers</a></li>
+                        <li><a href="products.html#control-transformers">Control Transformers</a></li>
+                        <li><a href="products.html#line-choke">Line Choke</a></li>
+                        <li><a href="products.html#custom-products">Customised Products</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> <strong>Address:</strong> Plot No. 45, Industrial Estate, Pimpri-Chinchwad, Maharashtra 411019, India</p>
+                        <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +91 20 2745 6789</p>
+                        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> contact@amolelectricals.com</p>
+                        <p><i class="fas fa-clock"></i> <strong>Hours:</strong> Mon-Fri 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Amol Electricals. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
